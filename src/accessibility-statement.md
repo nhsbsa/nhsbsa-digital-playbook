@@ -48,7 +48,7 @@ The NHSBSA is committed to making its website accessible, in accordance with the
 
 ### Compliance status
 
-This website is partially compliant with the (Web Content Accessibility Guidelines version 2.2)[https://www.w3.org/TR/WCAG22/]AA standard, due to the non-compliances listed below.
+This website is partially compliant with the [Web Content Accessibility Guidelines version 2.2](https://www.w3.org/TR/WCAG22/) AA standard, due to the non-compliances listed below.
 
 ## Non-accessible content
 
