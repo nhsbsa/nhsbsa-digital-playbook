@@ -1,0 +1,442 @@
+<html lang="en">
+
+<head>
+
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta name="description" content="Internal service design principles and standards">
+  <meta name="robots" content="noindex">
+  
+  <title>
+NHSBSA service design principles and standards - NHSBSA Digital, Data and Technology Playbook - NHSBSA
+  </title>
+
+    <!-- Google tag (gtag.js) -->
+    <script async="async" src="https://www.googletagmanager.com/gtag/js?id=G-NQ562NM01Z" type="text/plain" data-cookieconsent="statistics"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-NQ562NM01Z');
+    </script>
+
+  <!-- New NHSUK asset and font -->
+  <link href="https://assets.nhs.uk/" rel="preconnect" crossorigin>
+  <link type="font/woff2" href="https://assets.nhs.uk/fonts/FrutigerLTW01-55Roman.woff2" rel="preload" as="font" crossorigin>
+  <link type="font/woff2" href="https://assets.nhs.uk/fonts/FrutigerLTW01-65Bold.woff2" rel="preload" as="font" crossorigin>
+
+  <!-- NHS Icons -->
+  <link rel="shortcut icon" href="/nhsbsa-digital-playbook/nhsuk-frontend/assets/favicons/favicon.ico?v=68c7f017cfba" type="image/x-icon">
+  <link rel="apple-touch-icon" href="/nhsbsa-digital-playbook/nhsuk-frontend/assets/favicons/apple-touch-icon-180x180.png?v=15a5044def06">
+  <link rel="mask-icon" href="/nhsbsa-digital-playbook/nhsuk-frontend/assets/favicons/favicon.svg" color="#005eb8">
+  <link rel="icon" sizes="192x192" href="/nhsbsa-digital-playbook/nhsuk-frontend/assets/favicons/favicon-192x192.png?v=43924bfe6c7e">
+
+  <meta name="msapplication-TileImage" content="/nhsbsa-digital-playbook/nhsuk-frontend/assets/favicons/mediumtile-144x144.png?v=cf4985872492">
+  <meta name="msapplication-TileColor" content="#005eb8">
+  <meta name="msapplication-square70x70logo" content="/nhsbsa-digital-playbook/nhsuk-frontend/assets/favicons/smalltile-70x70.png?v=29f75b06cf75">
+  <meta name="msapplication-square150x150logo" content="/nhsbsa-digital-playbook/nhsuk-frontend/assets/favicons/mediumtile-150x150.png?v=89688d93af5b">
+  <meta name="msapplication-wide310x150logo" content="/nhsbsa-digital-playbook/nhsuk-frontend/assets/favicons/widetile-310x150.png?v=535c3996630d">
+  <meta name="msapplication-square310x310logo" content="/nhsbsa-digital-playbook/nhsuk-frontend/assets/favicons/largetile-310x310.png?v=294742e00ff4">
+
+  <meta property="og:url" content="https://nhsbsa.github.io/nhsbsa-digital-playbook/design/service-designer/principles-and-standards/"/>
+  <meta property="og:site_name" content="nhsbsa.nhs.uk"/>
+  <meta property="og:description" content="Internal service design principles and standards">
+  <meta property="og:type" content="website"/>
+  <meta property="og:locale" content="en_GB"/>
+  <meta property="og:image" content="https://nhsbsa.github.io/nhsbsa-digital-playbook/images/opengraph-image.png?v=b6b84e727630">
+  <meta property="og:title" content="NHSBSA service design principles and standards - NHSBSA Digital, Data and Technology Playbook - NHSBSA">
+
+  <link href="/nhsbsa-digital-playbook/stylesheets/application.css?v=a79b38a7f7fa" media="all" rel="stylesheet" type="text/css" />
+
+</head>
+
+<body class="">
+
+  <script>document.body.className = ((document.body.className) ? document.body.className + ' js-enabled' : 'js-enabled');</script>
+
+    
+<div id="nhsuk-cookie-banner" data-nosnippet="true" >
+    <div class="nhsuk-cookie-banner" id="cookiebanner" style="display:none;" data-cookie-version="1" data-policy-url="/nhsbsa-digital-playbook/cookie-policy/">
+        <div class="nhsuk-width-container app-width-container">
+                <h2>NHSBSA Digital, Data and Technology Playbook</h2>
+                    <p>We've put some small files called cookies on your device to make our site work.</p>
+                    <p>We'd also like to use analytics cookies. These send anonymous information about how our site is used to a service called Google Analytics. We use this information to improve our site.</p>
+                    <p>Let us know if this is OK. We'll use a cookie to save your choice across all our digital services for the next 3 calendar months. You can <a id="nhsuk-cookie-banner__link" href="/nhsbsa-digital-playbook/cookie-policy/" data-policy-url=/nhsbsa-digital-playbook/cookie-policy/">read more about our cookies</a> before you choose.</p>
+
+            <ul>
+                <li>
+                    <button class='nhsuk-button' id="nhsuk-cookie-banner__link_accept_analytics" href="#">I&#39;m OK with analytics cookies</button>
+                </li>
+                <li>
+                    <button class='nhsuk-button' id="nhsuk-cookie-banner__link_accept" href="#">Do not use analytics cookies</button>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="nhsuk-success-banner" id="nhsuk-cookie-confirmation-banner" style="display:none;">
+        <div class="nhsuk-width-container">
+            <p id="nhsuk-success-banner__message">You can change your cookie settings at any time using <a id="nhsuk-cookie-banner__link" href="/nhsbsa-digital-playbook/cookie-policy/" data-policy-url=/nhsbsa-digital-playbook/cookie-policy/">our cookies page</a>.</p>
+        </div>
+    </div>
+</div>
+
+
+    <a class="nhsuk-skip-link" href="#main-content">Skip to main content</a>
+
+
+    
+
+
+<header class="nhsuk-header nhsuk-header--organisation" role="banner">
+  
+  <div class="nhsuk-header__container">
+    <div class="nhsuk-header__logo nhsuk-header__logo--only">      <a class="nhsuk-header__link" href="/nhsbsa-digital-playbook/" aria-label="Business Services Authority  Digital, Data and Technology playbook homepage">  <svg class="nhsuk-logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 16" height="40" width="100">
+    <path class="nhsuk-logo__background" fill="#005eb8" d="M0 0h40v16H0z"></path>
+    <path class="nhsuk-logo__text" fill="#fff" d="M3.9 1.5h4.4l2.6 9h.1l1.8-9h3.3l-2.8 13H9l-2.7-9h-.1l-1.8 9H1.1M17.3 1.5h3.6l-1 4.9h4L25 1.5h3.5l-2.7 13h-3.5l1.1-5.6h-4.1l-1.2 5.6h-3.4M37.7 4.4c-.7-.3-1.6-.6-2.9-.6-1.4 0-2.5.2-2.5 1.3 0 1.8 5.1 1.2 5.1 5.1 0 3.6-3.3 4.5-6.4 4.5-1.3 0-2.9-.3-4-.7l.8-2.7c.7.4 2.1.7 3.2.7s2.8-.2 2.8-1.5c0-2.1-5.1-1.3-5.1-5 0-3.4 2.9-4.4 5.8-4.4 1.6 0 3.1.2 4 .6"></path>
+  </svg>
+
+        <span class="nhsuk-organisation-name">Business Services Authority</span>
+<span class="nhsuk-organisation-descriptor">Digital, Data and Technology playbook</span>      </a>    </div>
+    </div>
+    
+
+</header>
+
+<div class="nhsuk-width-container app-width-container">
+    <main class="nhsuk-main-wrapper app-main-wrapper" id="main-content" role="main">
+<div class="nhsuk-grid-row">
+  <div class="nhsuk-width-container app-width-container">
+    <div class="app-pane">
+      <div class="app-pane__side-bar">
+        <nav class="app-side-nav">
+        <h2 class="app-side-nav__heading">Contents</h2>
+        <div class="nhsbsa-nav__list">
+                <ol>
+                    
+                    <li><a href="#the-role-of-service-design">The role of service design</a>
+            		</li>
+
+                    <li><a href="#service-design-principles">Service design principles</a>
+            
+                <ol>
+                    
+                    <li><a href="#end-to-end-thinking">End-to-end thinking</a>
+            		</li>
+
+                    <li><a href="#evidence-based-design">Evidence-based design</a>
+            		</li>
+
+                    <li><a href="#value-driven-design">Value-driven design</a>
+            		</li>
+                </ol>
+            		</li>
+
+                    <li><a href="#service-blueprints-standards-and-guidelines">Service blueprints standards and guidelines</a>
+            
+                <ol>
+                    
+                    <li><a href="#blueprint-purpose-and-lifecycle">Blueprint purpose and lifecycle</a>
+            		</li>
+
+                    <li><a href="#what-a-blueprint-should-show">What a blueprint should show</a>
+            		</li>
+
+                    <li><a href="#core-blueprint-layers">Core blueprint layers</a>
+            		</li>
+
+                    <li><a href="#blueprint-accessibility-and-reuse">Blueprint accessibility and reuse</a>
+            		</li>
+                </ol>
+            		</li>
+
+                    <li><a href="#user-journey-maps-standards-and-guidance">User journey maps standards and guidance</a>
+            
+                <ol>
+                    
+                    <li><a href="#user-journey-map-purpose-and-lifecycle">User journey map purpose and lifecycle</a>
+            		</li>
+
+                    <li><a href="#what-a-user-journey-map-should-do">What a user journey map should do</a>
+            		</li>
+
+                    <li><a href="#core-user-journey-map-layers">Core user journey map layers</a>
+            		</li>
+                </ol>
+            		</li>
+
+                    <li><a href="#ecosystem-maps-standards-and-guidelines">Ecosystem Maps standards and guidelines</a>
+            
+                <ol>
+                    
+                    <li><a href="#purpose-and-lifecycle">Purpose and Lifecycle</a>
+            		</li>
+
+                    <li><a href="#what-an-ecosystem-map-should-show">What an Ecosystem Map Should Show</a>
+            		</li>
+                </ol>
+            		</li>
+
+                    <li><a href="#stakeholder-map-standards-and-guidelines">Stakeholder Map standards and guidelines</a>
+            
+                <ol>
+                    
+                    <li><a href="#purpose-and-lifecycle-1">Purpose and Lifecycle</a>
+            		</li>
+
+                    <li><a href="#what-a-stakeholder-map-should-show">What a stakeholder map should show</a>
+            		</li>
+                </ol>
+            		</li>
+
+                    <li><a href="#service-design-artefact-governance-and-standardisation-guidelines">Service Design Artefact Governance and Standardisation Guidelines</a>
+            		</li>
+                </ol>
+            </div>
+        </nav>
+      </div>
+
+      <div class="app-pane__main-content">
+        <div class="nhsuk-back-link no-js">  <a class="nhsuk-back-link__link" href="javascript:history.back()">
+  <svg class="nhsuk-icon nhsuk-icon__chevron-left" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" height="24" width="24">
+    <path d="M8.5 12c0-.3.1-.5.3-.7l5-5c.4-.4 1-.4 1.4 0s.4 1 0 1.4L10.9 12l4.3 4.3c.4.4.4 1 0 1.4s-1 .4-1.4 0l-5-5c-.2-.2-.3-.4-.3-.7z"></path>
+  </svg>
+  Go back</a>
+</div>
+
+      
+        <div class="nhsbsa-article-header">
+          <h1 class="nhsuk-heading-xl">
+            NHSBSA service design principles and standards
+          </h1>
+          
+        </div>
+      
+
+<h2 id="the-role-of-service-design" tabindex="-1"><a class="header-anchor" href="#the-role-of-service-design">The role of service design</a></h2>
+<p>Service design ensures services work effectively from end to end. We use evidence and user insight to design and improve services across digital, non-digital and assisted channels, identifying pain points, duplication and opportunities for improvement.</p>
+<p>By aligning user journeys, business processes and technology across organisational boundaries, we help deliver inclusive and sustainable services that meet both user and organisational needs.</p>
+<h2 id="service-design-principles" tabindex="-1"><a class="header-anchor" href="#service-design-principles">Service design principles</a></h2>
+<h3 id="end-to-end-thinking" tabindex="-1"><a class="header-anchor" href="#end-to-end-thinking">End-to-end thinking</a></h3>
+<p>We design services not just individual touchpoints.</p>
+<p>We design and improve end-to-end services around user needs, making sure they’re usable, inclusive, efficient, and valuable. By taking a whole-service approach across organisational boundaries, we align user experiences, operational processes, and business objectives to deliver better outcomes for users and the organisation.</p>
+<p>Service Design helps us:</p>
+<ul>
+<li>deliver better user experiences and improved outcomes</li>
+<li>reduce pain points, inefficiencies, and service failures</li>
+<li>increase efficiency across services, teams, processes and channels</li>
+<li>enable more informed strategic, policy, and delivery decisions</li>
+<li>align user needs with operational capabilities and organisational objectives</li>
+<li>create sustainable services that adapt to changing user and business needs</li>
+<li>support agile, user-centred delivery and continuous improvement</li>
+</ul>
+<h3 id="evidence-based-design" tabindex="-1"><a class="header-anchor" href="#evidence-based-design">Evidence-based design</a></h3>
+<p>We use evidence to drive decisions.</p>
+<p>We create service design artefacts, including:</p>
+<ul>
+<li>service blueprints</li>
+<li>user journey maps</li>
+<li>ecosystem maps</li>
+<li>stakeholder maps</li>
+</ul>
+<p>These help us identify gaps, duplication, pain points and opportunities for improvement across channels, touchpoints and organisational boundaries. This gives us a clear view of the service landscape and helps us make confident, evidence-based decisions.</p>
+<p>We may produce other artefacts where appropriate to help teams explore opportunities, align stakeholders and define future service direction.  Examples include:</p>
+<ul>
+<li>service propositions</li>
+<li>vision statements</li>
+<li>opportunity maps</li>
+<li>service concepts</li>
+</ul>
+<h3 id="value-driven-design" tabindex="-1"><a class="header-anchor" href="#value-driven-design">Value-driven design</a></h3>
+<p>We create value for users and the organisation.</p>
+<p>We design across digital, non-digital and assisted journeys. We align user experiences, business processes, technology and policy requirements to deliver seamless end-to-end services. This includes services that span NHS organisations and other government partners. Our aim is to improve outcomes for users while increasing operational efficiency.</p>
+<h2 id="service-blueprints-standards-and-guidelines" tabindex="-1"><a class="header-anchor" href="#service-blueprints-standards-and-guidelines">Service blueprints standards and guidelines</a></h2>
+<p>Service blueprints are used to understand and communicate how a service operates across frontstage and backstage activities. They help teams build a shared understanding and identify dependencies, pain points, operational challenges and opportunities for improvement.</p>
+<h3 id="blueprint-purpose-and-lifecycle" tabindex="-1"><a class="header-anchor" href="#blueprint-purpose-and-lifecycle">Blueprint purpose and lifecycle</a></h3>
+<ul>
+<li>create an as-is service blueprint during Discovery and Alpha, if sufficient information is available.</li>
+<li>develop a to-be blueprint from Alpha onwards, refining this iteratively throughout Beta and Live.</li>
+<li>only consider a to-be blueprint complete when the service has transitioned into business as usual (BAU) and the future-state design has been agreed in either Beta or Live.</li>
+</ul>
+<h3 id="what-a-blueprint-should-show" tabindex="-1"><a class="header-anchor" href="#what-a-blueprint-should-show">What a blueprint should show</a></h3>
+<p>A service blueprint should show:</p>
+<ul>
+<li>a visual representation of the end-to-end service, covering both frontstage and backstage activities</li>
+<li>how users, people, processes, technology and policies work together to deliver the service</li>
+<li>the full-service delivery landscape - balancing user needs, business objectives, policy constraints, pain points and opportunities for improvement</li>
+</ul>
+<h3 id="core-blueprint-layers" tabindex="-1"><a class="header-anchor" href="#core-blueprint-layers">Core blueprint layers</a></h3>
+<p>As a minimum, every blueprint should include the following named layers:</p>
+<ul>
+<li>user needs</li>
+<li>user actions</li>
+<li>frontstage interactions (services, channels and people)</li>
+<li>backstage actions (business processes and supporting technology)</li>
+<li>pain points</li>
+<li>gain points</li>
+<li>opportunities for improvement</li>
+</ul>
+<p>Where appropriate, we may need to include additional layers to support understanding of the service.</p>
+<h3 id="blueprint-accessibility-and-reuse" tabindex="-1"><a class="header-anchor" href="#blueprint-accessibility-and-reuse">Blueprint accessibility and reuse</a></h3>
+<p>We store all blueprints in the DDaT Blueprint Library to make them available across the directorate, supporting transparency, collaboration and service improvement.</p>
+<p>There should be both:</p>
+<ul>
+<li>a high-level service view suitable for broad stakeholder engagement</li>
+<li>a detailed service blueprint suitable for operational, design and delivery teams</li>
+</ul>
+<p>Consider the audience and purpose of the blueprint when deciding on the level of detail to include.</p>
+<h2 id="user-journey-maps-standards-and-guidance" tabindex="-1"><a class="header-anchor" href="#user-journey-maps-standards-and-guidance">User journey maps standards and guidance</a></h2>
+<p>A user journey map is used to communicate a user’s experience of a service.</p>
+<h3 id="user-journey-map-purpose-and-lifecycle" tabindex="-1"><a class="header-anchor" href="#user-journey-map-purpose-and-lifecycle">User journey map purpose and lifecycle</a></h3>
+<p>User journey maps:</p>
+<ul>
+<li>are a visual representation of the service based on user research and personas</li>
+<li>illustrate the actions, touchpoints, and experiences that a user goes through to achieve a goal within a service</li>
+<li>help teams build empathy and identify any unmet needs and opportunities</li>
+<li>are developed collaboratively with user researchers (URs) and based on validated personas</li>
+</ul>
+<p>If customer experience (CX) teams are part of the delivery team, service designers should work with them to make sure user journey maps complement and inform customer journey maps.</p>
+<p>This creates a shared understanding of user needs, supports alignment with wider business strategy, and enables a joined-up approach to service improvement.</p>
+<h3 id="what-a-user-journey-map-should-do" tabindex="-1"><a class="header-anchor" href="#what-a-user-journey-map-should-do">What a user journey map should do</a></h3>
+<p>A user journey map should:</p>
+<ul>
+<li>build a shared understanding of the user experience.</li>
+<li>identify pain points, gaps, and opportunities for improvement.</li>
+<li>visualise the service from the user’s perspective rather than an organisational perspective.</li>
+<li>align multidisciplinary teams around user needs and outcomes.</li>
+<li>inform service design, prioritisation, and decision-making.</li>
+<li>support business and CX strategies with evidence-based insights</li>
+</ul>
+<h3 id="core-user-journey-map-layers" tabindex="-1"><a class="header-anchor" href="#core-user-journey-map-layers">Core user journey map layers</a></h3>
+<p>As a minimum, every user journey map should include the following layers.</p>
+<ul>
+<li>user goal – what the user is trying to achieve</li>
+<li>stages of the journey – the key phases the user moves through</li>
+<li>user actions – what the user does at each stage</li>
+<li>touchpoints and channels – where interactions occur, such as a website, phone, email or face-to-face</li>
+<li>thoughts and needs – what the user is thinking or needs at each point</li>
+<li>emotions – how the experience feels throughout the journey</li>
+<li>pain points – frustrations, barriers, and unmet needs</li>
+<li>opportunities – areas where the service could be improved</li>
+</ul>
+<p>Consider the audience and purpose of the user journey map when deciding on the level of detail to include.</p>
+<h2 id="ecosystem-maps-standards-and-guidelines" tabindex="-1"><a class="header-anchor" href="#ecosystem-maps-standards-and-guidelines">Ecosystem Maps standards and guidelines</a></h2>
+<p>Ecosystem maps are used as a visual tool to identify all key roles, organisations, tools and connections in a specific environment or service.</p>
+<h3 id="purpose-and-lifecycle" tabindex="-1"><a class="header-anchor" href="#purpose-and-lifecycle">Purpose and Lifecycle</a></h3>
+<ul>
+<li>identify gaps – uncover missing steps, disconnected links and experiences, and broken processes within the service.</li>
+<li>understand dependencies – reveal how services, teams, processes, systems, and technologies rely on one another to deliver outcomes.</li>
+<li>inform strategic planning – provide evidence and insight to support prioritisation, service transformation, investment decisions, and future service design</li>
+</ul>
+<h3 id="what-an-ecosystem-map-should-show" tabindex="-1"><a class="header-anchor" href="#what-an-ecosystem-map-should-show">What an Ecosystem Map Should Show</a></h3>
+<p>An ecosystem map provides a holistic view of the people, organisations, systems, and interactions that influence or support a service. It helps teams understand the wider service landscape, identify dependencies, and uncover opportunities for improvement.</p>
+<h4 id="actors" tabindex="-1"><a class="header-anchor" href="#actors">Actors</a></h4>
+<p>The people, users, customers, teams, partners, organisations, service providers, and third parties involved in delivering, supporting, or interacting with the service.</p>
+<h4 id="touchpoints" tabindex="-1"><a class="header-anchor" href="#touchpoints">Touchpoints</a></h4>
+<p>The channels and points of interaction through which users and stakeholders engage with the service, such as websites, mobile applications, contact centres, emails, letters, physical locations, and face-to-face interactions.</p>
+<h4 id="systems-and-technology" tabindex="-1"><a class="header-anchor" href="#systems-and-technology">Systems and Technology</a></h4>
+<p>The software, databases, platforms, applications, and tools that enable service delivery behind the scenes and support operational processes.</p>
+<h4 id="relationships-and-dependencies" tabindex="-1"><a class="header-anchor" href="#relationships-and-dependencies">Relationships and Dependencies</a></h4>
+<p>The connections between actors, teams, services, systems, and organisations, showing how activities and outcomes rely on one another.</p>
+<h4 id="value-flows" tabindex="-1"><a class="header-anchor" href="#value-flows">Value Flows</a></h4>
+<p>The movement and exchange of information, data, money, goods, services, or decisions between different actors and systems within the ecosystem.</p>
+<h4 id="policies-and-external-influences-where-relevant" tabindex="-1"><a class="header-anchor" href="#policies-and-external-influences-where-relevant">Policies and External Influences (where relevant)</a></h4>
+<p>The legislation, regulations, standards, organisational policies, and environmental factors that shape how the service operates.</p>
+<h2 id="stakeholder-map-standards-and-guidelines" tabindex="-1"><a class="header-anchor" href="#stakeholder-map-standards-and-guidelines">Stakeholder Map standards and guidelines</a></h2>
+<p>A stakeholder map provides a visual representation of the people, groups, and organisations involved in, influencing, or affected by a service. It provides visibility of relationships, influence, responsibilities, and engagement needs both within and beyond the organisation.</p>
+<h3 id="purpose-and-lifecycle-1" tabindex="-1"><a class="header-anchor" href="#purpose-and-lifecycle-1">Purpose and Lifecycle</a></h3>
+<ul>
+<li>identify who is involved in, affected by, or influences the service</li>
+<li>understand relationships, influence, and decision-making.</li>
+<li>support effective engagement and collaboration.</li>
+<li>identify dependencies, risks, and opportunities.</li>
+<li>build alignment around shared service outcomes and objectives.</li>
+</ul>
+<h3 id="what-a-stakeholder-map-should-show" tabindex="-1"><a class="header-anchor" href="#what-a-stakeholder-map-should-show">What a stakeholder map should show</a></h3>
+<h4 id="stakeholders" tabindex="-1"><a class="header-anchor" href="#stakeholders">Stakeholders</a></h4>
+<p>The internal and external individuals, teams, organisations, partners, suppliers, and third parties who influence, deliver, support, govern, or are impacted by the service.</p>
+<h4 id="roles-and-responsibilities" tabindex="-1"><a class="header-anchor" href="#roles-and-responsibilities">Roles and Responsibilities</a></h4>
+<p>The role each stakeholder plays in the service, including decision-makers, service owners, delivery teams, subject matter experts, partners, and users.</p>
+<h4 id="relationships-and-connections" tabindex="-1"><a class="header-anchor" href="#relationships-and-connections">Relationships and Connections</a></h4>
+<p>How stakeholders interact with one another, including communication pathways, collaboration points, dependencies, and reporting lines.</p>
+<h4 id="influence-and-interest" tabindex="-1"><a class="header-anchor" href="#influence-and-interest">Influence and Interest</a></h4>
+<p>The level of influence, authority, and interest each stakeholder has in the service, helping teams understand who needs to be informed, consulted, involved, or empowered.</p>
+<h4 id="needs-and-expectations" tabindex="-1"><a class="header-anchor" href="#needs-and-expectations">Needs and Expectations</a></h4>
+<p>The goals, priorities, concerns, and expectations of different stakeholder groups and how these may align or conflict.</p>
+<h4 id="decision-making-and-governance" tabindex="-1"><a class="header-anchor" href="#decision-making-and-governance">Decision-Making and Governance</a></h4>
+<p>Key decision-makers, governance groups, and approval routes that influence service strategy, delivery, and outcomes.</p>
+<h4 id="opportunities-and-risks" tabindex="-1"><a class="header-anchor" href="#opportunities-and-risks">Opportunities and Risks</a></h4>
+<p>Areas where stakeholder relationships may create opportunities for collaboration, alignment, and improvement, or present risks, tensions, and barriers to change.</p>
+<h2 id="service-design-artefact-governance-and-standardisation-guidelines" tabindex="-1"><a class="header-anchor" href="#service-design-artefact-governance-and-standardisation-guidelines">Service Design Artefact Governance and Standardisation Guidelines</a></h2>
+<p>All service design artefacts should:</p>
+<ul>
+<li>follow our agreed standards for documenting, managing and storing service design artefacts, ensuring design decisions and service history are retained and accessible</li>
+<li>include a key or guide to support interpretation and consistent use</li>
+<li>blueprints should also align with DDaT-approved templates and accompanying documentation guidance and be uploaded to the User Centred Design Insights Library in the dedicated Service Design section (link to follow) as well as any service team space.</li>
+</ul>
+
+        <hr>
+        <h2 class="nhsuk-heading-l header-anchor" id="improve-the-playbook">Improve the playbook</h2>
+        <p>If you spot anything factually incorrect with this page or have ideas for improvement,
+          please share your suggestions.</p>
+
+        <p>Before you start, you will need a <a href="https://github.com/join?source=login">GitHub account</a>.
+        Github is an open forum where we collect feedback.</p>
+        
+
+<div class="nhsuk-action-link">
+  <a class="nhsuk-action-link__link" href="https://github.com/nhsbsa/nhsbsa-digital-playbook/discussions/new?category=UCD&amp;template=General-Playbook-Ideas.md&amp;title=Change%20to%20page%20&#39;%2Fdesign%2Fservice-designer%2Fprinciples-and-standards&#39;%20">
+    <svg class="nhsuk-icon nhsuk-icon__arrow-right-circle" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" width="36" height="36">
+      <path d="M0 0h24v24H0z" fill="none"></path>
+      <path d="M12 2a10 10 0 0 0-9.95 9h11.64L9.74 7.05a1 1 0 0 1 1.41-1.41l5.66 5.65a1 1 0 0 1 0 1.42l-5.66 5.65a1 1 0 0 1-1.41 0 1 1 0 0 1 0-1.41L13.69 13H2.05A10 10 0 1 0 12 2z"></path>
+    </svg>
+    <span class="nhsuk-action-link__text">Suggest a change to this page</span>
+  </a>
+</div>
+
+
+
+        <div class="nhsbsa-article--date">
+    <p class="nhsuk-body-s nhsuk-u-secondary-text-color nhsuk-u-margin-bottom-0">
+      Published: <time datetime="2026-12-14T13:27:07.000Z">14 December 2026</time>
+    </p>
+</div>
+
+
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+    </main>
+</div>
+
+    <footer role="contentinfo">
+  <div class="nhsuk-footer-container">
+    <div class="nhsuk-width-container app-width-container">
+      <div class="nhsuk-footer" id="nhsuk-footer">				<h2 class="nhsuk-u-visually-hidden">Support links</h2>
+				
+				<ul class="nhsuk-footer__list">					<li class="nhsuk-footer__list-item nhsuk-footer-default__list-item"><a class="nhsuk-footer__list-item-link" href="/nhsbsa-digital-playbook/accessibility-statement/">Accessibility statement</a></li>					<li class="nhsuk-footer__list-item nhsuk-footer-default__list-item"><a class="nhsuk-footer__list-item-link" href="https://www.nhsbsa.nhs.uk/contact-us">Contact us</a></li>					<li class="nhsuk-footer__list-item nhsuk-footer-default__list-item"><a class="nhsuk-footer__list-item-link" href="/nhsbsa-digital-playbook/cookie-policy/">Cookies</a></li>					<li class="nhsuk-footer__list-item nhsuk-footer-default__list-item"><a class="nhsuk-footer__list-item-link" href="https://github.com/nhsbsa/nhsbsa-digital-playbook">GitHub</a></li>				</ul>
+        <p class="nhsuk-footer__copyright">&copy; Crown copyright</p>
+      </div>
+			<div class="nhsuk-ogl-footer">
+				<p class="nhsuk-ogl-footer--text">
+				<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 483.2 195.7" height="17" width="41" focusable="false">
+				<path fill="currentColor" d="M421.5 142.8V.1l-50.7 32.3v161.1h112.4v-50.7zm-122.3-9.6A47.12 47.12 0 0 1 221 97.8c0-26 21.1-47.1 47.1-47.1 16.7 0 31.4 8.7 39.7 21.8l42.7-27.2A97.63 97.63 0 0 0 268.1 0c-36.5 0-68.3 20.1-85.1 49.7A98 98 0 0 0 97.8 0C43.9 0 0 43.9 0 97.8s43.9 97.8 97.8 97.8c36.5 0 68.3-20.1 85.1-49.7a97.76 97.76 0 0 0 149.6 25.4l19.4 22.2h3v-87.8h-80l24.3 27.5zM97.8 145c-26 0-47.1-21.1-47.1-47.1s21.1-47.1 47.1-47.1 47.2 21 47.2 47S123.8 145 97.8 145"></path>
+				</svg>
+				All content is available under the <a class="nhsuk-footer__list-item-link" href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/" rel="license">Open Government Licence v3.0</a>, except where otherwise stated.
+				</p>
+			</div>
+    </div>
+  </div>
+</footer>
+
+<script type="module" async>import mermaid from "https://unpkg.com/mermaid@11/dist/mermaid.esm.min.mjs";mermaid.initialize({"theme":"base","themeVariables":{"background":"#f0f4f5","primaryColor":"#d8dde0","primaryTextColor":"#000","primaryBorderColor":"#212b32","secondaryColor":"#f0f4f5","secondaryTextColor":"#000","tertiaryColor":"#ffb81C","tertiaryTextColor":"#fff","noteBkgColor":"#fff9c4","noteTextColor":"#000","lineColor":"#212b32","errorBkgColor":"#d5281b","errorTextColor":"#d5281b","git0":"#005eb8","git1":"#007f3b","git2":"#ffb81C","git3":"#ffeb3b","git4":"#d5281b","git5":"#7C2855","git6":"#330072","git7":"#212b32","gitBranchLabel0":"#fff","gitBranchLabel1":"#fff","gitBranchLabel2":"#000","gitBranchLabel3":"#000","gitBranchLabel4":"#fff","gitBranchLabel5":"#fff","gitBranchLabel6":"#fff","gitBranchLabel7":"#fff"},"gitGraph":{"showCommitLabel":false},"loadOnSave":true,"startOnLoad":false});const run=()=>mermaid.run();document.addEventListener('DOMContentLoaded',run);if(document.readyState!=='loading')run();</script>    <script src="/nhsbsa-digital-playbook/javascripts/nhsuk.min.js?v=c25341999277"></script>
+    <script src="/nhsbsa-digital-playbook/javascripts/application.js?v=13016328ce1d"></script>
+    <script src="/nhsbsa-digital-playbook/javascripts/cookie-banner.js?v=d12e888d2db3"></script>
+
+
+</body>
+</html>
