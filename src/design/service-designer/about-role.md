@@ -6,139 +6,130 @@ tags: service-design
 order: 1
 ---
 
-## What a service designer does
+## What our service designers do
 
-Service Design is a design practice that connects all aspects of a service cross-channel and cross-platform. This may be in the form of on paper, digitally, via telephony or assisted digital routes. This is done to make sure we create a closed loop service that will run smoothly and efficiently across multiple aspects of the business. Our service designers work with technical architects, product owners, delivery managers and other members of the UCD team to steer projects in terms of strategy, efficiency, technology, policy and process.
+Service design ensures services work effectively from end to end. We use evidence and user insight to design and improve services across digital, non-digital and assisted channels, identifying pain points, duplication and opportunities for improvement.  
 
-They also work with the Customer Experience (CX) team and user researchers to contribute to  customer journeys.   
+By aligning user journeys, business processes and technology across organisational boundaries, we help deliver inclusive and sustainable services that meet both user and organisational needs. 
 
-CX and UCD teams work in partnership to inform, influence and action improvements to user and customer experience, with the CX team leading on this within business operations and the UCD team within DDaT. This aligns customer and user experience, strengthening both UCD and CX change. This assures a truly user-centred approach to how all of our services are designed, developed and implemented, as well as aftercare. 
+Our service designers work with technical architects, product owners, delivery managers business analysists, and other members of the UCD team to steer projects in terms of strategy, efficiency, technology, policy and process. 
 
-### Service designers are responsible for:
+<!-- CX and UCD teams work in partnership to inform, influence and action improvements to user and customer experience, with the CX team leading on this within business operations and the UCD team within DDaT. This aligns customer and user experience, strengthening both UCD and CX change. This assures a truly user-centred approach to how all of our services are designed, developed and implemented, as well as aftercare.  -->
 
-- service blueprints of the overall service delivery
-- user journey maps, which link to user research personas
-- strategic direction of design within the project for the product/ service
-- advising on best practice with process, efficiencies and technologies, alongside other disciplines
+### What our service designers are responsible for
+
+Our service designers design and iterate user experiences and align processes and technologies across our digital services, websites, applications and internal platforms.
+
+In this role, we:
+
+- create and iterate service design artefacts based on user needs, evidence and business outcomes
+- use research, analytics and feedback to inform design decisions
+- communicate design decisions, risks and ideas clearly to teams and stakeholders
+- collaborate with users and multidisciplinary teams to develop and refine design solutions
+- support the strategic direction of design within the project for the service
+- contribute to product direction by identifying opportunities, risks and improvements
+- advise on best practice with process, efficiencies and technologies, alongside other disciplines
 - advise and orchestrate end to end service transformation alongside other disciplines
-- providing input into customer journey maps which are owned by the CX team and based on user personas 
+- provide input into customer journey maps which are owned by the CX team and based on user journey maps and user research personas
 
-### Service designers do not:
+In this role, the artefacts we will produce are: 
 
-- code prototypes
-- create interaction design flows and process maps
-- create content for both online and offline journeys
-- advise on best practice code or web based design
+- as-is and to-be service blueprints 
+- user journey maps (linked to personas) 
+- eco system maps
+- stakeholder maps 
 
-## Expectations of a Service Designer
+And other service propositions where appropriate such as: 
 
-### Expectations of ALL Service Designers
+- vision statements 
+- opportunity maps 
+- service concepts 
 
-- to have an understanding of Interaction Design best practice with prototypes, toolkits and service manuals 
-- to have an understanding of Content Design best practice with the service standard and cross-gov best practice
-- to know how to create and maintain a service blueprint for a service, to work with and identify when needed relevant disciplines to input into the service blueprint
-- to create and maintain user journey maps based on UR personas, reflecting research findings to underpin journey steps, actions, goals and pains
-- work to GOV / NHS design standards for digital services
-- ensure that all design across any channel online or offline is done in line with accessibility guidelines
-- collaborate and share work with other designers across NHS, not just within the NHSBSA
-- collaborate and work alongside other professions
-- contribute to, and write UCD Logs detailing decisions to change a service
-- take part in service reviews and have an understanding of how other disciplines such as Technical Architecture, Product Ownership and Delivery management interact with a service to deliver it to standard, addressing both business and user need, policy, process and efficiencies 
-- be an engaged and active member within the NHSBSA design community
-- to collaborate with the CX team on customer journey maps
-- to make sure customer journey maps reflect research findings that underpin user journey steps, actions, goals, pains and functions within the business  
-- to identify potential improvements that align with user and business needs
-- to be adaptable and responsive, with the ability to move between projects sometimes at short notice to support changing business priorities and user needs while maintaining continuity and quality of design work
+!!! warning Important
+We store all service blueprints in the DDaT Research Insights Library under the Blueprints section, making them accessible across the directorate to support transparency, collaboration, knowledge sharing, and continuous service improvement.
+!!!
 
-### Expectations of Junior Designers
+### What service designers do not do
 
-- can explain design decisions
-- work collaboratively
-- has a responsibility as part of a service
-- can work independently after being given direction by more senior designers
-- should be able to independently identify user issues and important needs
+Our service designers do not: 
 
-### Expectations of Midweight Service Designers
+- code prototypes 
+- create interaction design flows and process maps 
+- write or own content design across online and offline services 
+- advise on best practice code or web based design 
+- own or conduct user research themselves 
 
-- to know how to create and maintain a service blueprint for a service, to work with and identify when needed relevant disciplines to input into the service blueprint
-- to understand policy and process across different channels within the business and to be able to suggest improvements on how policy, process, business and user need, and technologies could be improved based on user research
-- confident and competent in mapping full service designs based on evidence 
-- can be trusted to make good decisions based on research and evidence and explain the rationale to others
-- can recognise when to ask for further guidance and support
-- contribute to the development of services and service transformation, recognising when a service has failure points or room for improvement
-- should be able to interpret evidence-based research and incorporate this into their advisories for a service
-- contribute to the alignment of Customer Journey Maps which are owned by the CX team and based on user personas 
+## Expectations of a service designer
 
-### Expectations of Senior Service Designers
+This guidence will help you:  
 
-- to know how to create, advise on best practice, and maintain a service blueprint for a service, to work with and identify when needed relevant disciplines to input into the service blueprint
-- to advise on and orchestrate transformational changes within policy and process across different channels within the business and to be able to implement improvements on how policy, process, business and user need, and technologies could be improved based on user research
-- work with minimal support and can influence, can mentor, coach and support others across UCD when needed 
-- will work with Lead Delivery Managers and Programme Directors to develop service concepts based off user research / business objectives, technology and process and influence change where necessary
-- will have responsibility across complex services
-- will help set direction and embed good practice within teams
-- will make important decisions for the service and can implement changes based on solid rationale factoring in both UCD and business strategy within a project
-- contribute to the alignment of Customer Journey Maps which are owned by the CX team and based on user personas 
+- learn about the different service design roles at NHSBSA 
+- understand what skills are needed at each level 
 
-::: details View Service Designer skills matrix
+### Expectations of all service designers
 
-::: card
+- create and maintain service design artefacts using the DDaT-approved templates
+- maintain the internal DDaT blueprint library by uploading service blueprints promptly and within agreed timescales
+- create and maintain user journey maps using research personas and insights to visualise the steps, actions, thoughts and emotions users experience when working towards a goal within a service
+- develop and maintain ecosystem maps to be used as a visual to identify all key roles, organisations and tools within a service
+- create and maintain stakeholder maps that provide a clear visual representation of the people, groups, organisations, and their relationships involved in the design, delivery, and governance of a service
+- create and maintain other artefacts that may be appropriate in supporting service design and teams to explore opportunities. Examples include service propositions, vision statements, opportunity maps, policy and legislative constraints summary and service concepts
+- understands the policies that underpin services and can clearly articulate their impact on user experience, delivery approaches, and organisational outcomes
+- work collaboratively across UCD and the wider service team, respecting the professional expertise of others while maintaining a shared focus on user needs and business outcomes
+- where Customer Experience (CX) teams are part of the delivery team, service designers should work collaboratively with them, ensuring user journey maps complement and inform customer journey maps
+- communicate design decisions clearly, explaining how they meet user and service needs
+- contribute to design critiques, showcases, playbacks, roundups and communities of practice
+- contribute to backlog refinement, user stories and delivery planning activities
+- actively share knowledge, feedback and good practice with peers
+- use evidence to influence design decisions within the team and service area
+- champion accessibility, inclusion and user-centred design principles across delivery teams
+- works in line with internal service design standards and established best practices
+- ensures that all design work, across both digital and non-digital channels, complies with recognised accessibility standards and guidelines
+- align with BSA ways of working for documenting, managing, and storing key artefacts and design histories to support effective service delivery
+- uses programmes and technologies that are approved and included on the BSA approved software list
+- participates in agile ways of working, including planning, stand-ups, reviews, retrospectives and design workshops
+- take ownership of, and actively contribute to, the delivery of work that supports successful service assessments
+- apply the GDS Service Standard and actively contribute to service assessments
+- confidently challenge assumptions and drive evidence based decision making
+- is adaptable and responsive, with the ability to move between projects to support changing business priorities and user needs, while maintaining continuity and quality of design work
 
-### Skills matrix
+### Expectations of midweight service designers 
 
-| Skill level | Junior Designer | Midweight Service Designer | Senior Service Designer |
-| ----------- | ----------- | ----------- | ----------- |
-| **Agile working** | Awareness | Working | Practitioner |
-| **Communicating information** | Working | Practitioner | Practitioner |
-| **Community collaboration** | Working | Practitioner | Practitioner |
-| **Digital perspective** | Working | Working | Practitioner |
-| **Evidence and context-based design** | Working | Practitioner | Expert |
-| **Experience of working with constraints** | Awareness | Working | Working |
-| **Facilitating risks and decisions** | Awareness | Practitioner | Practitioner |
-| **Leadership and guidance** | Awareness | Working | Practitioner |
-| **Prototyping in code** | Working | Working | Practitioner |
-| **Prototyping** | Working | Practitioner | Expert |
-| **Strategic thinking** | Awareness | Practitioner | Expert |
-| **User focus** | Working | Practitioner | Expert |
+- translate user needs, business requirements and research findings into clear, usable and evidence based designs
+- own the creation, maintenance, storage and management of key service design artefacts as defined in the "What is Expected of All Service Designers" framework, ensuring they support effective service design and delivery
+- develop a good understanding of the policies that underpin a service and their impact on users, delivery teams, and outcomes
+- identify opportunities for service improvement within policy constraints and use robust user evidence to highlight when policy is detrimental to users, helping to inform and inspire positive change within DHSC
+- apply research, data, and evidence to make confident decisions, ensuring that recommendations are transparent, justifiable, and clearly understood by colleagues and stakeholders
+- exercise sound judgement by recognising the limits of their knowledge and experience, seeking appropriate guidance and support when required
+- translate user needs, business requirements and research findings into clear, usable and evidence based designs
 
-[What does each skill level mean?](https://www.gov.uk/guidance/skill-levels-for-digital-data-and-technology-roles)
-:::
+ 
+
+### Expectations of senior service designers
+
+- advocate for and support the use of DDaT-approved service design artefacts and templates to ensure consistency, quality, and alignment across services
+- create, maintain, and provide guidance on service blueprints that map both as-is and to-be states (where applicable), providing a comprehensive end-to-end view of a service
+- champion and oversee the DDaT Blueprint Library, hosted within the Research Insights Library, ensuring service blueprints are maintained and published in a timely manner to enable knowledge sharing, support service continuity, and inform decision-making across the organisation
+- where Customer Experience teams form part of the delivery team, advocate for close collaboration between Service Design, Customer Experience, and wider UCD disciplines to ensure a joined-up understanding of user and organisational needs
+- work closely with delivery managers, product owners, service owners and other stakeholders to advocate for user-centred design, influencing decisions and driving change where needed to improve service outcomes
+- lead complex workshops and alignment sessions
+- take ownership of producing service design outputs when other design resource isn’t available
+- own and contribute to senior communities of practice and UCD days, driving engagement, professional standards and the development of the design community
+- review and provide quality assurance for the work of other designers
+- promote a shared understanding of the respective responsibilities and boundaries across design disciplines, enabling services to engage the right expertise at the right time
+- operate independently with minimal supervision, positively influencing others through expertise and collaboration
+- actively mentor, coach, and support colleagues across UCD, encouraging professional growth, capability building, and greater autonomy
+- promote and assure BSA ways of working, ensuring service design artefacts and histories are consistently documented, maintained, and shared to support collaboration, transparency, and informed decision-making
+- advocate for compliance with the GDS Service Standard, supporting teams to understand and apply its principles, and play an active role in preparing for and participating in service assessments
+- adhere to and champion internal service design standards
 
 ## Service design principles
 
-Generic Design principles for all design disciplines: [government design principles ](https://www.gov.uk/guidance/government-design-principles)
+As a service design community, we worked collaboratively to articulate the value that service design brings to services and to establish our internal principles and standards. 
 
-### 1. Be human-centred
-- consider the experience of all the people affected by the service.
-- services should be designed based on creating value for users and customers and to be as efficient as possible.
-- services should always be designed with input from all users of the service
+These principles and standards demonstrate how service design thinking and service design artefacts can help teams better understand and respond to user needs, identify opportunities for service improvement, and deliver meaningful business and user outcomes.
 
-### 2. Collaborate
-- services can and should be prototyped in conjunction with an Interaction Designer and tested by a User Researcher before being developed
-- services must be designed in conjunction with business need, public policy and available technologies with documented risk and outcomes based on Product Ownership vision for best delivery of the service
-- services should be designed and delivered in collaboration with all relevant stakeholders (both external and internal)
-
-### 3. Iterate
-
-- service design is an adaptive approach, iterating toward implementation.
-- services should be developed with minimum viable products (MVPs) in mind for delivery and then deployed. They should then be iterated and improved to add additional value based on user feedback and service data.
-
-### 4. Be sequential
-
-- the service should be visualised and orchestrated as a sequence of interrelated actions.
-- services should be designed to deliver a unified and efficient system rather than component-by-component which can lead to poor overall service performance.
-
-### 5. Address real needs
-
-- needs should be researched in reality, ideas tested in reality.
-- always consider equally, people, policy, assets and culture when looking at service transformation and always iterate or adapt based on research and data to help achieve business strategy and goals, documenting how any change would impact all four aspects of the service with risk and outcomes clearly explained.
-
-### 6. Have a holistic approach for an overall design strategy
-
-- services should sustainably address the needs of all stakeholders through the entire service and across the business.
-- services should be designed based on a genuine comprehension of the purpose of the service, the demand for the service and the ability of the service provider to deliver that service.
-- services should be designed on the understanding that special events (those that cause variation in general processes) will be treated as common events (and processes should be designed to accommodate them)
-- all service transformation and adaptation or review should be recommended based on the full service ecosystem and not just one aspect 
+[NHSBSA service design principles and standards](../principles-and-standards/)
 
 ## Sources
 
