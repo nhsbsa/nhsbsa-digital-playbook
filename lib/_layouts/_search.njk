@@ -1,0 +1,41 @@
+{% extends "_base.njk" %}
+
+{% block stylesheets %}
+  <link href="{{ '/pagefind/pagefind-ui.css' | url }}" rel="stylesheet">
+  <link href="{{ '/stylesheets/application.css' | url }}" media="all" rel="stylesheet" type="text/css" />
+{% endblock %}
+
+{% block header %}
+  {{ header({
+    "homeHref": homeUrl,
+    "ariaLabel": siteMeta.header.description,
+    "organisation": {
+      "name": siteMeta.header.organisation,
+      "descriptor": siteMeta.header.description
+    }
+    })
+  }}
+{% endblock %}
+
+{% block main %}
+<div class="nhsuk-width-container {{ containerClasses }}">
+  <main class="nhsuk-main-wrapper" id="main-content" role="main">
+    <div class="nhsuk-grid-row">
+      <div class="nhsuk-grid-column-three-quarters app-search">
+        <h1 class="nhsuk-heading-xl nhsuk-u-margin-bottom-4">Search the playbook</h1>
+        <p class="nhsuk-body-l">Find guidance, standards and resources for delivering digital services.</p>
+        <label class="nhsuk-label nhsuk-label--s" for="playbook-search">Search by keyword or topic</label>
+        <p class="nhsuk-hint" id="search-hint">Results update as you type.</p>
+        <div id="search-results"></div>
+        <p id="search-unavailable" role="status" hidden>Search is temporarily unavailable. Try reloading this page or <a href="{{ '/' | url }}">browse the playbook</a>.</p>
+        <noscript><p>Turn on JavaScript to search, or <a href="{{ '/' | url }}">browse the playbook</a>.</p></noscript>
+      </div>
+    </div>
+  </main>
+</div>
+{% endblock %}
+
+{% block pageScripts %}
+  <script src="{{ '/pagefind/pagefind-ui.js' | url }}"></script>
+  <script src="{{ '/javascripts/search-page.js' | url }}"></script>
+{% endblock %}
