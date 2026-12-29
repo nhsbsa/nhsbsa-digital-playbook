@@ -2,9 +2,11 @@
 layout: article
 title: "Route to live"
 description: "How we protect our users with a comprehensive toolset"
-tags: [dev, test]
+tags: [dev, tech]
 order: 0
-status: DRAFT
+review:
+    last_reviewed_date: 2026-12-29
+    review_cycle: ANNUAL
 ---
 We protect our users with a comprehensive toolset throughout the software delivery lifecycle. We use a "shift-left" approach. This means we integrate quality and security controls early in the development process, rather than leaving them until the end.
 
