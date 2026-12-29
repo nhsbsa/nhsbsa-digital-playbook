@@ -39,16 +39,16 @@ nodejs:
 nodejs_aws_lambda:
   - version: v26
     release: 2026-11-30
-    adopt: 2027-05-31
+    adopt: 2027-05-30
     decommission: 2029-04-30
   - version: v24
     release: 2025-11-30
-    adopt: 2026-05-31
+    adopt: 2026-05-30
     decommission: 2028-04-30
   - version: v22
     release: 2024-11-30
-    adopt: 2025-05-31
-    decommission: 2027-04-30
+    adopt: 2025-05-30
+    decommission: 2027-05-30
   - version: v20
     release: 2023-11-14
     adopt: 2024-05-14
