@@ -1,5 +1,9 @@
 ---
 nodejs:
+  - version: 27
+    release: 2027-04-22
+    adopt: 2027-10-20
+    decommission: 2030-04-30
   - version: 26
     release: 2026-04-22
     adopt: 2026-10-28
@@ -66,6 +70,10 @@ nodejs_aws_lambda:
     adopt: 2020-05-18
     decommission: 2023-03-31
 java:
+  - version: 29
+    release: 2027-09-01
+    adopt: 2028-03-01
+    decommission: 2032-09-01
   - version: 25
     release: 2025-09-01
     adopt: 2026-03-01
@@ -87,10 +95,14 @@ java:
     adopt: 2015-09-01
     decommission: 2022-03-01
 spring_boot:
+  - version: 4.2.x
+    release: 2026-11-01
+    adopt: 2027-01-01
+    decommission: 2027-12-01
   - version: 4.1.x
     release: 2026-06-01
-    adopt: 2027-07-01
-    decommission: 2028-07-01
+    adopt: 2026-08-01
+    decommission: 2027-07-01
   - version: 4.0.x
     release: 2025-11-01
     adopt: 2026-01-01
@@ -98,7 +110,7 @@ spring_boot:
   - version: 3.5.x
     release: 2025-05-22
     adopt: 2025-07-22
-    decommission: 2026-05-22
+    decommission: 2026-06-22
   - version: 3.4.x
     release: 2024-11-21
     adopt: 2025-01-21
@@ -156,31 +168,35 @@ spring_boot:
     adopt: 2017-03-30
     decommission: 2019-08-06
 spring_cloud:
-  - version: "2025.1 (Oakwood)"
+  - version: "2026.0 (4.2)"
+    release: 2026-11-20
+    adopt: 2027-01-20
+    decommission: 2029-11-20
+  - version: "2025.1 Oakwood (4.0/4.1)"
     release: 2025-11-25
     adopt: 2026-01-25
-    decommission: 2028-11-25
-  - version: "2025.0 (Northfields)"
+    decommission: 2027-07-01
+  - version: "2025.0 Northfields (3.5)"
     release: 2025-05-29
     adopt: 2025-07-29
     decommission: 2028-05-29
-  - version: "2024.0 (Moorgate)"
+  - version: "2024.0 Moorgate (3.4)"
     release: 2024-12-05
     adopt: 2025-02-05
     decommission: 2027-12-01
-  - version: "2023.0 (Leyton)"
+  - version: "2023.0 Leyton (3.2/3.3)"
     release: 2023-12-06
     adopt: 2024-02-06
     decommission: 2026-12-01
-  - version: "2022.0 (Kilburn)"
+  - version: "2022.0 Kilburn (3.0/3.1)"
     release: 2022-12-16
     adopt: 2023-02-16
     decommission: 2025-12-16
-  - version: "2021.0 (Jubilee)"
+  - version: "2021.0 Jubilee (2.6/2.7)"
     release: 2021-12-01
     adopt: 2022-02-01
     decommission: 2024-12-01
-  - version: "2020.0 (ilford)"
+  - version: "2020.0 Ilford (2.4/2.5)"
     release: 2020-12-22
     adopt: 2021-02-22
     decommission: 2023-12-22
@@ -210,6 +226,10 @@ java_aws_lambda:
     adopt: 2016-12-01
     decommission: 2024-02-08
 ruby:
+  - version: "4.1"
+    release: 2026-12-25
+    adopt: 2027-06-25
+    decommission: 2030-03-31
   - version: "4.0"
     release: 2025-12-25
     adopt: 2026-06-25

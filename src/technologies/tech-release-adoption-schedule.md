@@ -58,7 +58,12 @@ Include a `.nvmrc` file in the repository to specify the Node.js version in sour
 
 ::: details How we work out the adoption schedule for Node.js
 
-We follow the [Node.js](https://nodejs.org/en/about/previous-releases) release schedule.
+We follow the [Node.js release schedule](https://nodejs.org/en/about/previous-releases) and the [Node.js release working group release schedule](https://github.com/nodejs/release#release-schedule).
+
+The Node.js LTS approach changed from version 27 onwards:
+
+* All major releases will enter Long Term Support. We no longer ignore odd numbers
+* Each major will have an 'alpha' release. Alpha should not be used in production. The release dates below represent when the version enters 'current', after the alpha period.
 
 ::: card
 
@@ -167,6 +172,8 @@ __DECOMMISSION__
 : by end of OSS support date (3 years from the major release date and 12 months from minor release date)
 
 :::
+
+Spring Boot compatibility versions are shown in brackets
 
 {{ schedule.appReleaseAdoptionSchedule('spring_cloud') }}
 
