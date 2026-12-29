@@ -171,7 +171,7 @@ spring_cloud:
   - version: "2026.0 (4.2)"
     release: 2026-11-20
     adopt: 2027-01-20
-    decommission: 2029-11-20
+    decommission: 2027-12-01
   - version: "2025.1 Oakwood (4.0/4.1)"
     release: 2025-11-25
     adopt: 2026-01-25
@@ -179,27 +179,27 @@ spring_cloud:
   - version: "2025.0 Northfields (3.5)"
     release: 2025-05-29
     adopt: 2025-07-29
-    decommission: 2028-05-29
+    decommission: 2026-06-22
   - version: "2024.0 Moorgate (3.4)"
     release: 2024-12-05
     adopt: 2025-02-05
-    decommission: 2027-12-01
+    decommission: 2025-11-21
   - version: "2023.0 Leyton (3.2/3.3)"
     release: 2023-12-06
     adopt: 2024-02-06
-    decommission: 2026-12-01
+    decommission: 2025-05-23
   - version: "2022.0 Kilburn (3.0/3.1)"
     release: 2022-12-16
     adopt: 2023-02-16
-    decommission: 2025-12-16
+    decommission: 2024-05-18
   - version: "2021.0 Jubilee (2.6/2.7)"
     release: 2021-12-01
     adopt: 2022-02-01
-    decommission: 2024-12-01
+    decommission: 2023-11-18
   - version: "2020.0 Ilford (2.4/2.5)"
     release: 2020-12-22
     adopt: 2021-02-22
-    decommission: 2023-12-22
+    decommission: 2022-05-19
 java_aws_lambda:
   - version: "25"
     release: 2025-11-16

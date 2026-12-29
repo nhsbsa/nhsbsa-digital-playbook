@@ -169,7 +169,7 @@ __ADOPT__
 : 2 months after initial release
 
 __DECOMMISSION__
-: by end of OSS support date (3 years from the major release date and 12 months from minor release date)
+: by end of OSS support date for latest compatible Spring Boot release
 
 :::
 
